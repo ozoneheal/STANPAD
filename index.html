@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>STANPAD 지혈거즈 | 주식회사 오존힐 OZONEHEAL</title>
-<meta name="description" content="STANPAD는 카올린(Kaolin) 기반 지혈거즈입니다. 평균 2분 이내 지혈, 최대 4배 이상 흡수력, 조직 손상 최소화. 수술·외상·응급 현장을 위한 지혈 솔루션, 주식회사 오존힐.">
+<title>STANPAD™ 지혈거즈 | 주식회사 오존힐 OZONEHEAL</title>
+<meta name="description" content="STANPAD™는 카올린(Kaolin) 기반 지혈거즈입니다. X선 감지선 내장, 평균 2분 이내 지혈, 최대 4배 이상 흡수력, 조직 손상 최소화. 수술·외상·응급 현장을 위한 지혈 솔루션, 주식회사 오존힐.">
 <meta name="author" content="주식회사 오존힐">
 <meta name="theme-color" content="#0B1F3A">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="주식회사 오존힐">
-<meta property="og:title" content="STANPAD 지혈거즈 | 주식회사 오존힐">
-<meta property="og:description" content="카올린 기반 지혈거즈 STANPAD. 평균 2분 이내 지혈, 최대 4배 흡수력, 조직 손상 최소화.">
+<meta property="og:title" content="STANPAD™ 지혈거즈 | 주식회사 오존힐">
+<meta property="og:description" content="카올린 기반 지혈거즈 STANPAD™. X선 감지선 내장, 평균 2분 이내 지혈, 최대 4배 흡수력, 조직 손상 최소화.">
 <meta property="og:locale" content="ko_KR">
 <link rel="preconnect" href="https://cdn.jsdelivr.net">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -241,6 +241,10 @@
     font-size:clamp(1rem,.9vw + .78rem,1.12rem);line-height:1.8;
     max-width:52ch;
   }
+  .hero-tagline{
+    margin-top:12px;font-size:.72rem;font-weight:700;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--muted);line-height:1.6;
+  }
   .hero-meta{
     display:flex;flex-wrap:wrap;gap:8px;margin-top:26px;
   }
@@ -292,6 +296,11 @@
   }
   .hv-canvas{padding:clamp(18px,3vw,26px);position:relative;z-index:1}
   .hv-canvas svg{width:100%;height:auto}
+  .hv-photo{
+    margin:0;border-radius:14px;overflow:hidden;background:#fff;
+    box-shadow:0 20px 44px -28px rgba(0,0,0,.85);
+  }
+  .hv-photo img{display:block;width:100%;height:auto}
   .hv-stats{
     display:grid;grid-template-columns:repeat(3,1fr);
     border-top:1px solid rgba(255,255,255,.09);
@@ -389,6 +398,19 @@
     font-size:.93rem;color:var(--ink-soft);
   }
   .spec-list svg{width:19px;height:19px;color:var(--teal-dark);flex-shrink:0;margin-top:2px}
+
+  .spec-strip{
+    display:grid;grid-template-columns:repeat(5,1fr);gap:1px;
+    background:var(--line);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;margin-top:clamp(30px,4vw,44px);
+  }
+  .spec-strip > div{background:#fff;padding:18px 20px}
+  .spec-strip dt{
+    font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--muted);margin-bottom:7px;
+  }
+  .spec-strip dd{margin:0;font-size:.95rem;font-weight:700;color:var(--navy-900);line-height:1.5}
+  .spec-strip dd small{display:block;font-weight:500;font-size:.76rem;color:var(--muted);margin-top:3px;letter-spacing:0}
 
   /* ============================================================
      Principle steps
@@ -724,6 +746,7 @@
     .step::before{display:none}
     .compare-layout{grid-template-columns:1fr}
     .app-grid{grid-template-columns:1fr 1fr}
+    .spec-strip{grid-template-columns:repeat(3,1fr)}
     .company-layout{grid-template-columns:1fr}
     .contact-layout{grid-template-columns:1fr}
   }
@@ -735,6 +758,7 @@
     .strip-item{padding:20px 18px}
     .product-grid{grid-template-columns:1fr}
     .app-grid{grid-template-columns:1fr}
+    .spec-strip{grid-template-columns:1fr 1fr}
     .hv-float--a{left:-6px;top:14%}
     .hv-float--b{right:-4px;bottom:12%}
     .form-grid{grid-template-columns:1fr}
@@ -840,19 +864,21 @@
   <section class="hero" aria-labelledby="hero-title">
     <div class="container hero-inner">
       <div class="hero-copy">
-        <span class="eyebrow reveal">STANPAD Hemostatic Gauze</span>
+        <span class="eyebrow reveal">STANPAD™ · Hemostatic Gauze</span>
         <h1 id="hero-title" class="reveal" data-delay="1">
           출혈을 멈추는 시간을,<br>
           <span class="accent">2분 이내</span>로.
         </h1>
         <p class="hero-lead reveal" data-delay="2">
-          STANPAD는 카올린(Kaolin) 기반의 지혈거즈입니다. 수술과 외상 현장에서 검증된 원리로
+          STANPAD™는 카올린(Kaolin) 기반의 지혈거즈입니다. 수술과 외상 현장에서 검증된 원리로
           혈액에만 작용해, 조직 손상을 최소화하면서 빠르게 지혈합니다.
         </p>
+        <p class="hero-tagline reveal" data-delay="2">X-Ray detectable hemostatic gauze to control bleeding</p>
         <div class="hero-meta reveal" data-delay="2">
           <span class="chip"><i aria-hidden="true"></i>Kaolin 기반</span>
           <span class="chip"><i aria-hidden="true"></i>평균 2분 이내 지혈</span>
           <span class="chip"><i aria-hidden="true"></i>최대 4배 이상 흡수</span>
+          <span class="chip"><i aria-hidden="true"></i>X선 감지선 내장</span>
         </div>
         <div class="hero-cta reveal" data-delay="3">
           <a class="btn btn--primary" href="mailto:ozoneheal@naver.com?subject=%5BSTANPAD%20%EC%A0%9C%ED%92%88%20%EB%AC%B8%EC%9D%98%5D">
@@ -882,80 +908,12 @@
             <span class="label"><i aria-hidden="true"></i>Kaolin Hemostatic Gauze</span>
             <span class="hv-tag">STANPAD</span>
           </div>
-          <div class="hv-canvas">
-            <svg viewBox="0 0 520 320" role="img" aria-labelledby="pad-title pad-desc">
-              <title id="pad-title">STANPAD 지혈거즈 구조 도해</title>
-              <desc id="pad-desc">카올린이 코팅된 거즈가 출혈 부위의 혈액을 흡수해 응고를 활성화하는 모습을 표현한 도해입니다.</desc>
-              <defs>
-                <linearGradient id="gPad" x1="0" y1="0" x2="1" y2="1">
-                  <stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#DCE8F6"/>
-                </linearGradient>
-                <linearGradient id="gCore" x1="0" y1="0" x2="1" y2="1">
-                  <stop offset="0" stop-color="#22CBB9"/><stop offset="1" stop-color="#1D6FE0"/>
-                </linearGradient>
-                <linearGradient id="gGlow" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0" stop-color="#5BE3D4" stop-opacity=".55"/>
-                  <stop offset="1" stop-color="#5BE3D4" stop-opacity="0"/>
-                </linearGradient>
-                <pattern id="mesh" width="13" height="13" patternUnits="userSpaceOnUse">
-                  <path d="M0 0H13M0 0V13" stroke="#B9CDE4" stroke-width="1" stroke-opacity=".55"/>
-                </pattern>
-                <filter id="padShadow" x="-20%" y="-20%" width="140%" height="150%">
-                  <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#04101F" flood-opacity=".55"/>
-                </filter>
-              </defs>
-
-              <!-- glow behind pad -->
-              <ellipse cx="260" cy="170" rx="205" ry="118" fill="url(#gGlow)" opacity=".35"/>
-
-              <!-- gauze pad -->
-              <g filter="url(#padShadow)">
-                <rect x="72" y="62" width="376" height="216" rx="26" fill="url(#gPad)"/>
-                <rect x="72" y="62" width="376" height="216" rx="26" fill="url(#mesh)"/>
-                <rect x="72" y="62" width="376" height="216" rx="26" fill="none" stroke="#C6D8EC" stroke-width="1.5"/>
-                <!-- inner pad edge -->
-                <rect x="98" y="88" width="324" height="164" rx="18" fill="none" stroke="#A8C2DE" stroke-width="1.5" stroke-dasharray="5 5" opacity=".85"/>
-              </g>
-
-              <!-- kaolin coating dots -->
-              <g fill="#0FB5A6" opacity=".55">
-                <circle cx="128" cy="112" r="3.2"/><circle cx="152" cy="140" r="2.4"/><circle cx="118" cy="164" r="2.8"/>
-                <circle cx="146" cy="196" r="2.2"/><circle cx="124" cy="220" r="3"/><circle cx="172" cy="112" r="2"/>
-                <circle cx="392" cy="112" r="3"/><circle cx="368" cy="138" r="2.4"/><circle cx="398" cy="168" r="2.6"/>
-                <circle cx="372" cy="196" r="2.2"/><circle cx="396" cy="220" r="3"/><circle cx="348" cy="112" r="2"/>
-                <circle cx="164" cy="236" r="2.4"/><circle cx="356" cy="236" r="2.4"/>
-              </g>
-
-              <!-- coagulation center: expanding rings -->
-              <g fill="none" stroke="#22CBB9">
-                <circle cx="260" cy="170" r="38" stroke-opacity=".9" stroke-width="2"/>
-                <circle cx="260" cy="170" r="58" stroke-opacity=".5" stroke-width="1.6" stroke-dasharray="4 6"/>
-                <circle cx="260" cy="170" r="80" stroke-opacity=".3" stroke-width="1.4" stroke-dasharray="3 8"/>
-              </g>
-
-              <!-- core disc with cross -->
-              <circle cx="260" cy="170" r="30" fill="url(#gCore)" opacity=".95"/>
-              <path d="M252 156h16v9h9v13h-9v9h-16v-9h-9v-13h9v-9Z" fill="#FFFFFF" opacity=".96"/>
-
-              <!-- absorption arrows -->
-              <g stroke="#7FE3D8" stroke-width="2" stroke-linecap="round" fill="none" opacity=".9">
-                <path d="M120 78V52"/><path d="m114 58 6-6 6 6"/>
-                <path d="M400 78V52"/><path d="m394 58 6-6 6 6"/>
-                <path d="M120 262v26"/><path d="m114 282 6 6 6-6"/>
-                <path d="M400 262v26"/><path d="m394 282 6 6 6-6"/>
-              </g>
-
-              <!-- floating labels -->
-              <g font-family="Pretendard, 'Noto Sans KR', sans-serif" font-size="12" font-weight="600">
-                <rect x="150" y="282" width="112" height="26" rx="13" fill="#0F2C4C" stroke="#2A4A6E"/>
-                <circle cx="166" cy="295" r="3.2" fill="#22CBB9"/>
-                <text x="176" y="299" fill="#CFE1F2">Kaolin 코팅</text>
-
-                <rect x="276" y="282" width="118" height="26" rx="13" fill="#0F2C4C" stroke="#2A4A6E"/>
-                <circle cx="292" cy="295" r="3.2" fill="#5BE3D4"/>
-                <text x="302" y="299" fill="#CFE1F2">흡수 · 응고 활성</text>
-              </g>
-            </svg>
+          <div class="hv-canvas hv-canvas--photo">
+            <figure class="hv-photo">
+              <img src="assets/stanpad-hero.jpg"
+                   alt="STANPAD™ X-Ray detectable hemostatic gauze — 진공 포장된 10매 제품과 X선 감지선이 들어간 지혈거즈"
+                   width="1252" height="702" decoding="async">
+            </figure>
           </div>
           <div class="hv-stats">
             <div><b>2분 이내</b><span>평균 지혈 시간</span></div>
@@ -1009,13 +967,17 @@
         </div>
         <div class="body reveal" data-delay="2">
           <p>
-            <strong>STANPAD</strong>는 수술·외상 현장에서 검증된 <strong>카올린(Kaolin) 기반 지혈거즈</strong>입니다.
+            <strong>STANPAD™</strong>는 수술·외상 현장에서 검증된 <strong>카올린(Kaolin) 기반 지혈거즈</strong>입니다.
             출혈 부위에 직접 압박해 혈액을 빠르게 흡수하고, 체내 화학물질이나 약물을 더하지 않고
             자연 응고를 유도합니다.
           </p>
           <p>
             대동맥·경동맥 노출 수술부터 신경외과·척추수술, 외상환자 출혈 컨트롤, 구급차·헬기 등
             응급 의료 상황까지 — 지혈이 필요한 순간에 일관된 성능을 목표로 합니다.
+          </p>
+          <p>
+            X선 촬영으로 위치를 확인할 수 있는 <strong>감지선(X-Ray detectable thread)</strong>이 들어 있어
+            수술 중·수술 후 확인이 가능하며, 10cm × 10cm 규격 10매를 진공 포장으로 공급합니다.
           </p>
           <ul class="spec-list">
             <li>
@@ -1033,6 +995,14 @@
           </ul>
         </div>
       </div>
+
+      <dl class="spec-strip reveal">
+        <div><dt>제품명</dt><dd>STANPAD™</dd></div>
+        <div><dt>제품 형태</dt><dd>Hemostatic Gauze<small>X-Ray Detectable</small></dd></div>
+        <div><dt>규격</dt><dd>10cm × 10cm</dd></div>
+        <div><dt>포장</dt><dd>10매 진공포장<small>10 sheets / vacuum packed</small></dd></div>
+        <div><dt>특징</dt><dd>X선 감지선 내장<small>X-Ray detectable thread</small></dd></div>
+      </dl>
 
       <div class="product-grid">
         <article class="card reveal">
@@ -1463,7 +1433,7 @@
             <span>OZONEHEAL Co., Ltd.</span>
           </span>
         </a>
-        <p>의료기기·무역업(수출입)·도소매<br>STANPAD 지혈거즈 공급 및 유통</p>
+        <p>의료기기·무역업(수출입)·도소매<br>STANPAD™ 지혈거즈 공급 및 유통</p>
       </div>
 
       <nav class="footer-nav" aria-label="바닥글 메뉴">
@@ -1488,7 +1458,7 @@
     </div>
 
     <p class="disclaimer">
-      본 페이지는 STANPAD 제품 소개를 위한 자료입니다. 제품의 사용 방법과 적용 범위는 제품 설명서 및
+      본 페이지는 STANPAD™ 제품 소개를 위한 자료입니다. 제품의 사용 방법과 적용 범위는 제품 설명서 및
       의료 전문가의 판단에 따라 결정되며, 본문에 기재된 수치는 제품 자료를 기준으로 한 것으로
       환자 상태와 사용 환경에 따라 달라질 수 있습니다.
     </p>

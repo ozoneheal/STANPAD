@@ -4,7 +4,7 @@ STANPAD 지혈거즈를 소개하는 주식회사 오존힐(주)의 단일 페�
 빌드 도구 없이 `index.html` 한 파일로 동작하며, GitHub Pages로 배포됩니다.
 
 - 라이브: https://bigdra777-create.github.io/ozoneheal/
-- 구성: 정적 HTML 1개 (CSS·JS·SVG 인라인, 외부 이미지 없음)
+- 구성: 정적 HTML 1개 + 제품 이미지 1장(`assets/stanpad-hero.jpg`), CSS·JS·SVG 인라인
 - 반응형: 데스크톱 / 태블릿 / 모바일
 - 문의: 전화 02-2039-7581 · 이메일 ozoneheal@naver.com
 
