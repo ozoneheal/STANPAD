@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>STANPAD™ 지혈거즈 | 주식회사 오존힐 OZONEHEAL</title>
-<meta name="description" content="STANPAD™는 카올린(Kaolin) 기반 지혈거즈입니다. X선 감지선 내장, 평균 2분 이내 지혈, 최대 4배 이상 흡수력, 조직 손상 최소화. 수술·외상·응급 현장을 위한 지혈 솔루션, 주식회사 오존힐.">
+<meta name="description" content="STANPAD™는 카올린(Kaolin) 기반 국소지혈용 드레싱(2등급, 치료재료코드 K9205088)입니다. X선 감지선 내장, 평균 2분 이내 지혈, 최대 4배 이상 흡수력. 수술·외상·응급 현장을 위한 지혈 솔루션, 주식회사 오존힐.">
 <meta name="author" content="주식회사 오존힐">
 <meta name="theme-color" content="#0B1F3A">
 <meta property="og:type" content="website">
@@ -130,15 +130,10 @@
     min-height:72px;
   }
   .brand{display:inline-flex;align-items:center;gap:11px;flex-shrink:0}
-  .brand-mark{
-    width:38px;height:38px;border-radius:11px;flex-shrink:0;
-    background:linear-gradient(150deg,var(--navy-800),var(--navy-950));
-    display:grid;place-items:center;box-shadow:0 6px 16px -8px rgba(11,31,58,.9);
-  }
-  .brand-mark svg{width:20px;height:20px}
   .brand-text{display:flex;flex-direction:column;line-height:1.15}
   .brand-text strong{font-size:1.02rem;letter-spacing:-.02em;color:var(--navy-900)}
   .brand-text span{font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:600}
+  .brand-logo{height:46px;width:auto;display:block}
 
   .nav{display:flex;align-items:center;gap:6px}
   .nav a{
@@ -692,6 +687,12 @@
   .footer-brand .brand{margin-bottom:14px}
   .footer-brand .brand-text strong{color:#fff}
   .footer-brand .brand-text span{color:#7E93AC}
+  .brand--footer{align-items:center}
+  .footer-logo-panel{
+    display:inline-flex;background:#fff;border-radius:12px;padding:9px 12px;
+    box-shadow:0 10px 24px -18px rgba(0,0,0,.9);
+  }
+  .footer-logo-panel img{height:44px;width:auto;display:block}
   .footer-brand p{font-size:.84rem;line-height:1.75;color:#93A9C2}
   .footer-nav{display:flex;flex-wrap:wrap;gap:8px 22px;align-content:flex-start}
   .footer-nav a{font-size:.86rem;color:#B9C9DC;transition:color .18s ease}
@@ -717,6 +718,217 @@
   .reveal[data-delay="3"]{transition-delay:.24s}
 
   /* ============================================================
+     Product detail / usage / model table
+     ============================================================ */
+  .product-detail{
+    display:grid;grid-template-columns:1.06fr .94fr;gap:clamp(16px,2.2vw,26px);
+    margin-top:clamp(30px,4vw,44px);
+  }
+  .detail-card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius-lg);
+    padding:clamp(22px,2.6vw,30px);box-shadow:var(--shadow-sm);
+  }
+  .detail-card > h3{font-size:1.02rem;margin-bottom:18px;display:flex;align-items:center;gap:9px}
+  .detail-card > h3 svg{width:18px;height:18px;color:var(--teal-dark);flex-shrink:0}
+  .detail-list > div{
+    display:grid;grid-template-columns:92px 1fr;gap:12px;
+    padding:10px 0;border-bottom:1px solid var(--line);font-size:.88rem;
+  }
+  .detail-list > div:last-child{border-bottom:0;padding-bottom:0}
+  .detail-list dt{color:var(--muted);font-weight:600;font-size:.79rem;padding-top:2px}
+  .detail-list dd{margin:0;color:var(--navy-900);font-weight:600;line-height:1.6}
+  .detail-list dd small{display:block;font-weight:500;color:var(--muted);font-size:.75rem;margin-top:3px}
+  .code-pill{
+    display:inline-block;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-size:.84em;font-weight:700;letter-spacing:.04em;color:#0B3B8C;
+    background:var(--blue-soft);border:1px solid #D5E2F8;border-radius:6px;padding:1px 8px;
+  }
+  .model-table{width:100%;border-collapse:collapse;font-size:.86rem}
+  .model-table caption{caption-side:top;text-align:left;font-size:.78rem;color:var(--muted);padding-bottom:12px}
+  .model-table th{
+    font-size:.7rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--muted);text-align:left;padding:0 8px 10px;border-bottom:1px solid var(--line-strong);
+    white-space:nowrap;
+  }
+  .model-table td{padding:12px 8px;border-bottom:1px solid var(--line);vertical-align:middle;font-variant-numeric:tabular-nums}
+  .model-table tbody tr:last-child td{border-bottom:0;padding-bottom:2px}
+  .model-table td.model{font-weight:700;color:var(--navy-900);white-space:nowrap}
+  .model-table td.pack{color:var(--ink-soft)}
+  .model-tag{
+    display:inline-block;margin-left:5px;padding:1px 5px;border-radius:4px;
+    font-size:.6rem;font-weight:800;color:var(--teal-dark);background:var(--teal-soft);
+    letter-spacing:0;vertical-align:2px;
+  }
+  .model-note{margin-top:14px;font-size:.76rem;color:var(--muted);line-height:1.7}
+
+  .usage-strip{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);
+    border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-top:16px;
+  }
+  .usage-strip > div{background:#fff;padding:16px 20px}
+  .usage-strip dt{
+    font-size:.69rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--muted);margin-bottom:5px;
+  }
+  .usage-strip dd{margin:0;font-size:.86rem;font-weight:600;color:var(--navy-900);line-height:1.55}
+  .usage-strip dd small{display:block;font-weight:500;font-size:.75rem;color:var(--muted);margin-top:3px}
+
+  .usage-steps{margin-top:clamp(34px,4.4vw,52px);padding-top:clamp(28px,3.4vw,40px);border-top:1px solid var(--line)}
+  .usage-steps-head{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+  .usage-steps-head h3{font-size:clamp(1.1rem,1.9vw,1.35rem)}
+  .usage-steps ol{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .usage-steps li{
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;
+    box-shadow:var(--shadow-sm);
+  }
+  .us-no{
+    display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;
+    background:var(--teal-soft);color:var(--teal-dark);font-size:.75rem;font-weight:800;
+    margin-bottom:10px;font-variant-numeric:tabular-nums;
+  }
+  .usage-steps p{font-size:.86rem;color:var(--ink-soft);line-height:1.7}
+  .usage-steps strong{color:var(--navy-900)}
+
+  /* ============================================================
+     Mechanism (dual action)
+     ============================================================ */
+  .mechanism{
+    margin-top:clamp(38px,4.8vw,60px);padding-top:clamp(30px,3.8vw,44px);
+    border-top:1px solid rgba(255,255,255,.12);
+  }
+  .mech-head{max-width:760px;margin-bottom:24px}
+  .mech-head h3{color:#fff;font-size:clamp(1.15rem,2vw,1.5rem);margin-top:10px}
+  .mech-head p{color:#A9BDD4;font-size:.9rem;margin-top:8px}
+  .mech-grid{display:grid;grid-template-columns:1fr 1fr 1.12fr;gap:14px}
+  .mech-card{
+    background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.13);
+    border-radius:14px;padding:20px 20px 22px;
+  }
+  .mech-card .mech-k{
+    font-size:.67rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:#7FE3D8;
+  }
+  .mech-card h4{color:#fff;font-size:.98rem;margin:9px 0 8px;letter-spacing:-.01em}
+  .mech-card p{color:#A9BDD4;font-size:.85rem;line-height:1.72}
+  .mech-card--result{
+    background:linear-gradient(160deg,rgba(15,181,166,.2),rgba(29,111,224,.16));
+    border-color:rgba(91,227,212,.38);
+  }
+  .mech-note{
+    margin-top:18px;font-size:.86rem;color:#C6D7E8;line-height:1.75;
+    display:flex;gap:10px;align-items:flex-start;max-width:960px;
+  }
+  .mech-note svg{width:18px;height:18px;color:#5BE3D4;flex-shrink:0;margin-top:3px}
+
+  /* ============================================================
+     Clinical evidence
+     ============================================================ */
+  .evidence{margin-top:clamp(38px,4.8vw,58px);padding-top:clamp(30px,3.8vw,44px);border-top:1px dashed var(--line-strong)}
+  .evidence-head{margin-bottom:22px}
+  .evidence-head h3{font-size:clamp(1.2rem,2.1vw,1.55rem);margin-top:10px}
+  .evidence-head p{color:var(--muted);font-size:.9rem;margin-top:8px}
+  .evidence-stat{
+    display:flex;flex-wrap:wrap;align-items:center;gap:12px 34px;
+    background:var(--navy-900);color:#fff;border-radius:var(--radius);
+    padding:20px 26px;margin-bottom:16px;
+  }
+  .evidence-stat .es-item b{
+    display:block;font-size:clamp(1.4rem,2.4vw,1.7rem);font-weight:800;letter-spacing:-.03em;
+    font-variant-numeric:tabular-nums;line-height:1.2;
+  }
+  .evidence-stat .es-item span{font-size:.76rem;color:#A9BDD4}
+  .evidence-stat .es-vs{color:#5F7A99;font-weight:800;font-size:.82rem;letter-spacing:.08em}
+  .evidence-stat .es-cite{margin-left:auto;font-size:.76rem;color:#8FA6C0;line-height:1.65;max-width:330px}
+  .evidence-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .evidence-card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:22px;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;gap:9px;
+  }
+  .evidence-card .ev-kicker{font-size:.67rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--teal-dark)}
+  .evidence-card h4{font-size:.93rem;line-height:1.55}
+  .evidence-card p{font-size:.83rem;color:var(--muted);line-height:1.72;flex:1}
+  .evidence-card cite{
+    font-style:normal;font-size:.72rem;color:#8A9AAD;line-height:1.65;
+    border-top:1px solid var(--line);padding-top:10px;
+  }
+  .evidence-card cite a{color:var(--teal-dark);text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px}
+  .evidence-sub{margin-top:26px;margin-bottom:12px;font-size:.92rem;color:var(--navy-900)}
+  .evidence-list{display:grid;gap:9px}
+  .evidence-list li{
+    background:#fff;border:1px solid var(--line);border-radius:12px;
+    padding:13px 16px;font-size:.82rem;color:var(--muted);line-height:1.65;
+  }
+  .evidence-list b{color:var(--navy-900);font-weight:700}
+  .evidence-foot{margin-top:14px;font-size:.75rem;color:var(--muted);line-height:1.7}
+
+  /* ============================================================
+     Certification / safety / FAQ
+     ============================================================ */
+  .cert-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:clamp(26px,3.4vw,38px)}
+  .cert-card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:22px;box-shadow:var(--shadow-sm);
+  }
+  .cert-card .cert-ico{
+    width:40px;height:40px;border-radius:11px;display:grid;place-items:center;
+    background:var(--blue-soft);color:#1D5FBF;margin-bottom:14px;
+  }
+  .cert-card .cert-ico svg{width:20px;height:20px}
+  .cert-card h3{font-size:.94rem;line-height:1.5;margin-bottom:6px}
+  .cert-card p{font-size:.8rem;color:var(--muted);line-height:1.65}
+  .cert-no{
+    display:block;margin-top:10px;font-size:.78rem;font-weight:700;color:var(--navy-900);
+    font-variant-numeric:tabular-nums;letter-spacing:.01em;
+  }
+  .cert-no span{display:block;font-size:.71rem;font-weight:500;color:var(--muted);margin-top:2px;letter-spacing:0}
+
+  .safety-list{
+    display:grid;grid-template-columns:repeat(2,1fr);gap:12px 28px;margin-top:20px;
+    padding:22px 24px;border-radius:var(--radius);background:#fff;border:1px solid var(--line);
+    box-shadow:var(--shadow-sm);
+  }
+  .safety-list li{display:flex;gap:11px;align-items:flex-start;font-size:.88rem;color:var(--ink-soft);line-height:1.7}
+  .safety-list svg{width:18px;height:18px;color:var(--teal-dark);flex-shrink:0;margin-top:3px}
+
+  .dept-block{margin-top:clamp(24px,3vw,32px)}
+  .dept-block h3{font-size:.86rem;font-weight:700;color:var(--muted);letter-spacing:.04em}
+  .dept-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .dept-chips li{
+    font-size:.84rem;font-weight:650;color:var(--ink-soft);background:#fff;
+    border:1px solid var(--line-strong);border-radius:999px;padding:8px 15px;
+  }
+
+  .faq-block{margin-top:clamp(40px,5vw,60px);padding-top:clamp(30px,3.6vw,44px);border-top:1px solid var(--line)}
+  .faq-block h3{font-size:clamp(1.2rem,2.1vw,1.5rem)}
+  .faq-block > p{color:var(--muted);font-size:.9rem;margin-top:8px}
+  .faq{display:grid;gap:12px;margin-top:22px;max-width:940px}
+  .faq details{
+    background:#fff;border:1px solid var(--line);border-radius:14px;
+    box-shadow:var(--shadow-sm);overflow:hidden;
+  }
+  .faq summary{
+    cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:18px;align-items:center;
+    padding:18px 22px;font-weight:700;font-size:.95rem;color:var(--navy-900);line-height:1.5;
+  }
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{
+    content:"+";font-size:1.3rem;line-height:1;color:var(--teal-dark);font-weight:600;
+    flex-shrink:0;transition:transform .2s ease;
+  }
+  .faq details[open] summary::after{transform:rotate(45deg)}
+  .faq .faq-body{padding:0 22px 20px;font-size:.9rem;color:var(--muted);line-height:1.8}
+  .faq .faq-body p + p{margin-top:8px}
+
+  .slogan{display:flex;flex-direction:column;gap:5px;margin-top:28px}
+  .slogan-word{
+    font-size:clamp(1.7rem,3.2vw,2.3rem);font-weight:800;letter-spacing:-.045em;
+    color:var(--navy-900);line-height:1.1;
+  }
+  .slogan-word b{font-weight:800}
+  .slogan-word i{font-style:italic;font-weight:400;color:#2A6FC0;letter-spacing:-.02em}
+  .slogan-sub{font-size:.72rem;font-weight:700;letter-spacing:.3em;color:var(--muted)}
+  .footer-slogan{margin-top:10px;font-size:.71rem;font-weight:700;letter-spacing:.22em;color:#7E93AC}
+
+  /* ============================================================
      Responsive
      ============================================================ */
   @media (max-width:1080px){
@@ -736,6 +948,9 @@
     body.nav-open .nav{display:flex}
     .nav a{padding:13px 12px;font-size:.98rem;border-radius:10px}
     .nav-toggle{display:block}
+    .brand-logo{height:38px}
+    .footer-logo-panel img{height:38px}
+    .usage-steps ol{grid-template-columns:1fr 1fr}
     .header-call{display:none}
     .hero-inner{grid-template-columns:1fr;gap:44px;padding-block:clamp(40px,7vw,64px)}
     .hero-copy{max-width:none}
@@ -744,6 +959,10 @@
     .product-intro{grid-template-columns:1fr;gap:22px}
     .steps{grid-template-columns:1fr 1fr;gap:34px 22px}
     .step::before{display:none}
+    .product-detail{grid-template-columns:1fr}
+    .mech-grid{grid-template-columns:1fr}
+    .evidence-grid{grid-template-columns:1fr 1fr}
+    .cert-grid{grid-template-columns:1fr 1fr}
     .compare-layout{grid-template-columns:1fr}
     .app-grid{grid-template-columns:1fr 1fr}
     .spec-strip{grid-template-columns:repeat(3,1fr)}
@@ -761,6 +980,13 @@
     .spec-strip{grid-template-columns:1fr 1fr}
     .hv-float--a{left:-6px;top:14%}
     .hv-float--b{right:-4px;bottom:12%}
+    .evidence-grid{grid-template-columns:1fr}
+    .evidence-stat .es-cite{margin-left:0;max-width:none}
+    .safety-list{grid-template-columns:1fr}
+    .usage-strip{grid-template-columns:1fr 1fr}
+    .model-table{font-size:.82rem}
+    .model-table td,.model-table th{padding-left:6px;padding-right:6px}
+    .usage-steps ol{grid-template-columns:1fr}
     .form-grid{grid-template-columns:1fr}
 
     /* comparison table -> stacked cards */
@@ -822,23 +1048,17 @@
 <!-- ===================== Header ===================== -->
 <header class="site-header" id="top">
   <div class="container header-inner">
-    <a class="brand" href="#top" aria-label="주식회사 오존힐 홈페이지 처음으로">
-      <span class="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none">
-          <path d="M10 3h4v6h6v4h-6v6h-4v-6H4V9h6V3Z" fill="#22CBB9"/>
-        </svg>
-      </span>
-      <span class="brand-text">
-        <strong>오존힐</strong>
-        <span>OZONEHEAL</span>
-      </span>
+    <a class="brand" href="#top" aria-label="ozone heal — 주식회사 오존힐 홈페이지 처음으로">
+      <img class="brand-logo" src="assets/ozoneheal-logo-wordmark.png"
+           alt="ozone heal — CLEAN FRESH HEALING" width="820" height="355" decoding="async">
     </a>
 
     <nav class="nav" id="primary-nav" aria-label="주요 메뉴">
       <a href="#product">제품 소개</a>
       <a href="#principle">작용 원리</a>
-      <a href="#compare">성능 비교</a>
+      <a href="#compare">성능·근거</a>
       <a href="#application">적용 분야</a>
+      <a href="#safety">인증·안전</a>
       <a href="#company">회사 소개</a>
       <a href="#contact">문의</a>
     </nav>
@@ -977,7 +1197,8 @@
           </p>
           <p>
             X선 촬영으로 위치를 확인할 수 있는 <strong>감지선(X-Ray detectable thread)</strong>이 들어 있어
-            수술 중·수술 후 확인이 가능하며, 10cm × 10cm 규격 10매를 진공 포장으로 공급합니다.
+            수술 중·수술 후 확인이 가능하며, 10cm × 10cm·5cm × 5cm 등 용도에 맞는 규격을
+            진공 포장으로 공급합니다.
           </p>
           <ul class="spec-list">
             <li>
@@ -995,14 +1216,6 @@
           </ul>
         </div>
       </div>
-
-      <dl class="spec-strip reveal">
-        <div><dt>제품명</dt><dd>STANPAD™</dd></div>
-        <div><dt>제품 형태</dt><dd>Hemostatic Gauze<small>X-Ray Detectable</small></dd></div>
-        <div><dt>규격</dt><dd>10cm × 10cm</dd></div>
-        <div><dt>포장</dt><dd>10매 진공포장<small>10 sheets / vacuum packed</small></dd></div>
-        <div><dt>특징</dt><dd>X선 감지선 내장<small>X-Ray detectable thread</small></dd></div>
-      </dl>
 
       <div class="product-grid">
         <article class="card reveal">
@@ -1051,6 +1264,72 @@
           </p>
         </article>
       </div>
+
+      <div class="product-detail">
+        <div class="detail-card reveal">
+          <h3>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 3h6v4.4l3.8 6.4a2.8 2.8 0 0 1-2.4 4.2H7.6a2.8 2.8 0 0 1-2.4-4.2L9 7.4V3Z"/>
+              <path d="M8.6 13.5h6.8"/><path d="M9 3h6"/>
+            </svg>
+            의료기기 정보
+          </h3>
+          <dl class="detail-list">
+            <div><dt>품목명</dt><dd>국소지혈용 드레싱</dd></div>
+            <div><dt>허가등급</dt><dd>2등급</dd></div>
+            <div><dt>허가번호</dt><dd>제인 16-4746호<small>한국의료기기안전정보원</small></dd></div>
+            <div><dt>품목분류번호</dt><dd><span class="code-pill">B07100.01</span></dd></div>
+            <div><dt>보험구분</dt><dd>선별급여</dd></div>
+            <div><dt>치료재료코드</dt><dd><span class="code-pill">K9205088</span><small>혈관 중재적 시술 후 지혈용</small></dd></div>
+            <div><dt>성분</dt><dd>천연 Cotton + 카올린(고령토)<small>Aluminum silicate · Al₂O₃·2SiO₂·2H₂O</small></dd></div>
+            <div><dt>판매사</dt><dd>(주)오존힐</dd></div>
+            <div><dt>제조사</dt><dd>오스젠(주)</dd></div>
+          </dl>
+        </div>
+
+        <div class="detail-card reveal" data-delay="1">
+          <h3>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="7" width="7" height="10" rx="1.6"/><rect x="14" y="7" width="7" height="10" rx="1.6"/><path d="M10 12h4"/>
+            </svg>
+            모델 및 규격
+          </h3>
+          <table class="model-table">
+            <caption>용도에 따라 규격을 선택할 수 있습니다.</caption>
+            <thead>
+              <tr><th scope="col">모델</th><th scope="col">규격</th><th scope="col">포장</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="model">STANPAD 81001</td><td>10cm × 10cm · 8겹</td><td class="pack">1매 / 파우치</td></tr>
+              <tr><td class="model">STANPAD 81010</td><td>10cm × 10cm · 8겹</td><td class="pack">10매 / 파우치</td></tr>
+              <tr><td class="model">STANPAD 81040<span class="model-tag">추가 규격</span></td><td>10cm × 40cm</td><td class="pack">3매 / 파우치</td></tr>
+              <tr><td class="model">STANPAD 80505</td><td>5cm × 5cm</td><td class="pack">5매 / 파우치</td></tr>
+            </tbody>
+          </table>
+          <p class="model-note">PT자료 기준 3종 외에 81040(10cm × 40cm)이 추가 규격으로 안내되고 있습니다. 전 제품 진공 포장·멸균 공급, 거즈 중앙에 X-ray 감지선 내장. 유효기간은 제조일로부터 3년입니다.</p>
+        </div>
+      </div>
+
+      <dl class="usage-strip reveal">
+        <div><dt>멸균</dt><dd>감마선 멸균<small>ISO 11137-1, 2, 3</small></dd></div>
+        <div><dt>보관</dt><dd>실온 1~30℃<small>직사광선·습기 주의</small></dd></div>
+        <div><dt>사용</dt><dd>일회용<small>재사용 금지</small></dd></div>
+        <div><dt>제거</dt><dd>적용 후 24시간 이내<small>필요 시 생리식염수 사용</small></dd></div>
+      </dl>
+
+      <div class="usage-steps reveal">
+        <div class="usage-steps-head">
+          <span class="eyebrow">사용 방법</span>
+          <h3>개봉부터 제거까지, 네 단계</h3>
+        </div>
+        <ol>
+          <li><span class="us-no">01</span><p>파우치를 개봉해 거즈를 꺼냅니다.</p></li>
+          <li><span class="us-no">02</span><p>출혈 부위에 거즈를 완전히 밀착시킵니다.</p></li>
+          <li><span class="us-no">03</span><p>지혈될 때까지 <strong>최소 3분 이상</strong> 강하게 압박합니다.</p></li>
+          <li><span class="us-no">04</span><p>필요 시 붕대로 지속 압박하고, 봉합 전(24시간 이내) 제거합니다.</p></li>
+        </ol>
+      </div>
+
     </div>
   </section>
 
@@ -1096,6 +1375,35 @@
           <h3>수 분 이내 완전 지혈</h3>
           <p>수 분 이내 지혈을 완료하고, 주변 조직 손상을 최소화합니다.</p>
         </li>
+
+      <div class="mechanism reveal">
+        <div class="mech-head">
+          <span class="eyebrow eyebrow--light">작용 기전</span>
+          <h3>두 경로를 함께 여는 이중 작용(Dual Action)</h3>
+          <p>STANPAD의 카올린은 혈액 응고의 시작 단계에서 두 가지 경로를 동시에 활성화합니다.</p>
+        </div>
+        <div class="mech-grid">
+          <div class="mech-card">
+            <span class="mech-k">Pathway 01</span>
+            <h4>내재적 응고 기전</h4>
+            <p>혈장의 Factor XII, Factor XI, pre-kallikrein을 활성화해 내재적 응고 경로를 시동합니다.</p>
+          </div>
+          <div class="mech-card">
+            <span class="mech-k">Pathway 02</span>
+            <h4>혈소판 경로</h4>
+            <p>혈소판의 Factor XI-like protein을 활성화해 지혈 반응을 보강합니다.</p>
+          </div>
+          <div class="mech-card mech-card--result">
+            <span class="mech-k">Result</span>
+            <h4>빠르고 견고한 지혈</h4>
+            <p>높은 흡수성으로 출혈 부위의 응고 인자와 혈소판 농도를 높이고, 두 경로가 함께 작동해 혈전 형성을 앞당깁니다.</p>
+          </div>
+        </div>
+        <p class="mech-note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.4"/><path d="M12 2.8v3M12 18.2v3M2.8 12h3M18.2 12h3M5.5 5.5l2.1 2.1M16.4 16.4l2.1 2.1M18.5 5.5l-2.1 2.1M7.6 16.4l-2.1 2.1"/></svg>
+          Aspirin·Clopidogrel 등 항혈소판제를 복용 중인 환자, Coumadin으로 응고인자 기능이 저하된 환자에서도 지혈 작용을 나타냅니다.
+        </p>
+      </div>
       </ol>
     </div>
   </section>
@@ -1195,6 +1503,52 @@
           </table>
         </div>
       </div>
+
+      <div class="evidence reveal">
+        <div class="evidence-head">
+          <span class="eyebrow">임상 근거</span>
+          <h3>카올린 기반 지혈거즈, 임상에서 확인된 성능</h3>
+          <p>동일한 카올린 기반 지혈거즈 계열 제품의 최신 무작위 임상 연구입니다.</p>
+        </div>
+
+        <div class="evidence-stat">
+          <div class="es-item"><b>79.1%</b><span>5분 내 지혈 · 카올린 거즈</span></div>
+          <span class="es-vs">VS</span>
+          <div class="es-item"><b>58.4%</b><span>5분 내 지혈 · 일반 거즈</span></div>
+          <p class="es-cite">심장수술 231명 무작위 대조시험(7개 병원) · 10분 지혈률 89.8% vs 68.4% (p&lt;0.001)</p>
+        </div>
+
+        <div class="evidence-grid">
+          <article class="evidence-card">
+            <span class="ev-kicker">2023 · Randomized trial</span>
+            <h4>심장수술 출혈 지혈</h4>
+            <p>카올린 함침 지혈거즈가 일반 거즈보다 5분·10분 지혈률에서 유의하게 높았고, 30일 이상반응에서는 차이가 없었습니다.</p>
+            <cite>Mumtaz MA, et al. JTCVS Open. 2023;14:134-144.<br><a href="https://doi.org/10.1016/j.xjon.2023.03.016" target="_blank" rel="noopener">DOI 10.1016/j.xjon.2023.03.016</a></cite>
+          </article>
+          <article class="evidence-card">
+            <span class="ev-kicker">2024 · Randomized comparison</span>
+            <h4>요골동맥 압박 시간 단축</h4>
+            <p>관상동맥 시술 712명에서 카올린 거즈 병용 시 압박 시간이 근위부 57±20분 vs 83±19분, 원위부 48±12분 vs 63±12분으로 짧았습니다.</p>
+            <cite>Bernát I, et al. Eur Heart J. 2024 (학회 초록).<br><a href="https://doi.org/10.1093/eurheartj/ehae666.2398" target="_blank" rel="noopener">DOI 10.1093/eurheartj/ehae666.2398</a></cite>
+          </article>
+          <article class="evidence-card">
+            <span class="ev-kicker">2023 · Prospective study</span>
+            <h4>석회화된 대퇴동맥 지혈</h4>
+            <p>중증 동맥 석회화 환자 100명에서 평균 지혈 시간이 18±2.2분 vs 30분으로 짧았고, 혈종 발생률도 2% vs 16%로 낮았습니다.</p>
+            <cite>Meng FC, Lee CY. Quant Imaging Med Surg. 2023;13(1):282-292.<br><a href="https://doi.org/10.21037/qims-21-1164" target="_blank" rel="noopener">DOI 10.21037/qims-21-1164</a></cite>
+          </article>
+        </div>
+
+        <h4 class="evidence-sub">초기 임상·동물 연구</h4>
+        <ul class="evidence-list">
+          <li><b>Kheirabadi BS, et al.</b> J Trauma. 2009;67:450-460. — 돼지 사지 동맥 출혈 모델에서 카올린 거즈의 혈액 손실이 chitosan·일반 거즈보다 적었습니다.</li>
+          <li><b>Trabattoni D, et al.</b> Eur Radiol. 2011;21(8):1687-1691. — 200명 무작위 배정, 지혈 5.4±1.5분 vs 도수 압박 25±15분 (p&lt;0.001).</li>
+          <li><b>Politi L, et al.</b> 2010. — 카올린 충전 패드의 단시간 압박에 대한 무작위 임상시험(요골동맥 조기 출혈·폐색 예방).</li>
+          <li><b>Trabattoni D, et al.</b> Int J Recent Sci Res. 2015;6(3):2919-2921. — TAVI 후 혈관 폐쇄 기구 사용 환자 45명에서 카올린 거즈 보조 지혈.</li>
+        </ul>
+
+        <p class="evidence-foot">※ 위 연구들은 STANPAD 자체의 임상시험이 아니라 동일한 카올린 기반 지혈거즈 계열 제품에 대한 학술 근거입니다. 실제 임상 결과는 환자 상태와 사용 환경에 따라 달라질 수 있습니다.</p>
+      </div>
     </div>
   </section>
 
@@ -1264,11 +1618,112 @@
           제품 사용 전 설명서와 의료 전문가의 판단을 확인해 주세요.
         </p>
       </div>
+
+      <div class="dept-block reveal">
+        <h3>적용 진료과</h3>
+        <ul class="dept-chips">
+          <li>응급실</li><li>신경외과</li><li>정형외과</li><li>산부인과</li><li>외상외과</li>
+          <li>흉부외과</li><li>성형외과</li><li>비뇨기과</li><li>마취통증의학과</li><li>치과</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Certification / safety / FAQ ===================== -->
+  <section class="section section--tint" id="safety" aria-labelledby="safety-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">인증 · 안전성</span>
+        <h2 id="safety-title">인증과 시험으로 확인된 안전성</h2>
+        <p>식약처 의료기기 인증과 KTC 시험 성적, 특허 출원으로 제품의 안전성과 기술력을 뒷받침합니다.</p>
+      </div>
+
+      <div class="cert-grid">
+        <article class="cert-card reveal">
+          <div class="cert-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3 4.5 6v5.4c0 4.5 3.2 7.7 7.5 9.1 4.3-1.4 7.5-4.6 7.5-9.1V6L12 3Z"/><path d="m8.8 12 2.2 2.2 4.2-4.4"/>
+            </svg>
+          </div>
+          <h3>식약처 의료기기 제조 인증</h3>
+          <p>국소지혈용 드레싱 2등급 제조 인증을 취득했습니다.</p>
+          <span class="cert-no">제인 16-4746호<span>2016. 09. 13</span></span>
+        </article>
+
+        <article class="cert-card reveal" data-delay="1">
+          <div class="cert-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 18h6"/><path d="M10 21h4"/>
+              <path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5.9 1.2.9 1.9V16h5.2v-.2c0-.7.3-1.4.9-1.9A6 6 0 0 0 12 3Z"/>
+            </svg>
+          </div>
+          <h3>제조 기술 특허 출원</h3>
+          <p>국소지혈용 드레싱 제조 방법 및 그 제조물에 대한 특허를 출원했습니다.</p>
+          <span class="cert-no">10-2016-0088092<span>2016. 07. 12</span></span>
+        </article>
+
+        <article class="cert-card reveal" data-delay="2">
+          <div class="cert-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 3h6v5l3.4 9.2A2.5 2.5 0 0 1 16 20.5H8a2.5 2.5 0 0 1-2.4-3.3L9 8V3Z"/><path d="M8 14h8"/>
+            </svg>
+          </div>
+          <h3>KTC 생물학적 안전성 시험</h3>
+          <p>한국기계전기전자시험연구원 생물학적 안전성 시험에 적합 판정을 받았습니다.</p>
+          <span class="cert-no">MD 2016-00055<span>2016. 06. 15</span></span>
+        </article>
+
+        <article class="cert-card reveal" data-delay="3">
+          <div class="cert-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3c2.5 2.3 4 5.2 4 8.2A4 4 0 0 1 8 11.2C8 8.2 9.5 5.3 12 3Z"/>
+              <path d="M12 21v-6"/><path d="M8.6 18.6 12 15l3.4 3.6"/>
+            </svg>
+          </div>
+          <h3>KTC 멸균 시험</h3>
+          <p>멸균 제품의 무균 상태에 대한 시험에서 적합 판정을 받았습니다.</p>
+          <span class="cert-no">MD 2016-00173<span>2016. 06. 15</span></span>
+        </article>
+      </div>
+
+      <ul class="safety-list reveal">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>카올린은 고령토 유래 천연 미네랄로, 알레르기·이상반응 보고가 없는 재료입니다.</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>감마선 멸균(ISO 11137)·진공 포장으로 유통 과정의 오염 위험을 줄였습니다.</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>X-ray 감지선이 있어 체내 잔류 여부를 방사선으로 확인할 수 있습니다.</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>공식 독성시험을 통과해 안전성을 확보한 제품입니다.</li>
+      </ul>
+
+      <div class="faq-block reveal">
+        <h3>자주 묻는 질문</h3>
+        <p>도입 전에 가장 많이 확인하시는 내용을 정리했습니다.</p>
+        <div class="faq">
+          <details>
+            <summary>카올린에 독성이 있지 않나요?</summary>
+            <div class="faq-body">
+              <p>STANPAD는 공식 독성시험을 통과해 안전성을 확보한 제품입니다. 카올린은 고령토 유래 미네랄로 분자가 작아 체내 알레르기 반응이나 면역반응을 유발하지 않습니다.</p>
+              <p>카올린 코팅 지혈거즈는 미국·일본·유럽을 비롯해 세계적으로 사용되고 있으며, 해외에서는 광범위한 출혈의 빠른 지혈과 휴대 편의성 때문에 군용으로도 많이 쓰입니다.</p>
+            </div>
+          </details>
+          <details>
+            <summary>STANPAD는 어떤 범위에 사용하나요?</summary>
+            <div class="faq-body">
+              <p>자상·열상·찰과상과 같은 국소 부위에 물리적 압박을 가해 지혈하는 용도로 사용합니다. 수술, 수술 후, 피부과적 외과 창상, 외상으로 인한 심한 출혈의 일시적 처치에도 사용할 수 있습니다.</p>
+              <p>일회용 제품으로, 적용 후 24시간 이내에 제거합니다. 제거 시 필요하면 생리식염수를 사용할 수 있습니다.</p>
+            </div>
+          </details>
+          <details>
+            <summary>어떤 진료과에서 사용할 수 있나요?</summary>
+            <div class="faq-body">
+              <p>응급실, 신경외과, 정형외과, 산부인과, 외상외과, 흉부외과, 성형외과, 비뇨기과, 마취통증의학과, 치과 등에서 사용됩니다.</p>
+            </div>
+          </details>
+        </div>
+      </div>
     </div>
   </section>
 
   <!-- ===================== Company ===================== -->
-  <section class="section section--tint" id="company" aria-labelledby="company-title">
+  <section class="section" id="company" aria-labelledby="company-title">
     <div class="container">
       <div class="company-layout">
         <div class="company-copy reveal">
@@ -1276,8 +1731,12 @@
           <h2 id="company-title">의료기기와 무역을<br>함께 다루는 파트너</h2>
           <p>
             주식회사 오존힐은 의료기기·무역업(수출입)·도소매를 중심으로 사업을 운영하는 기업입니다.
-            STANPAD 지혈거즈를 비롯한 의료기기 제품의 공급과 유통을 담당하며,
+            STANPAD™ 지혈거즈를 비롯한 의료기기 제품의 공급과 유통을 담당하며,
             국내외 파트너와의 거래를 이어가고 있습니다.
+          </p>
+          <p class="slogan" aria-label="ozone heal — CLEAN FRESH HEALING">
+            <span class="slogan-word"><b>ozone</b> <i>heal</i></span>
+            <span class="slogan-sub">CLEAN&nbsp;&nbsp;FRESH&nbsp;&nbsp;HEALING</span>
           </p>
           <ul class="company-points">
             <li>
@@ -1424,9 +1883,10 @@
   <div class="container">
     <div class="footer-top">
       <div class="footer-brand">
-        <a class="brand" href="#top" aria-label="맨 위로">
-          <span class="brand-mark" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none"><path d="M10 3h4v6h6v4h-6v6h-4v-6H4V9h6V3Z" fill="#22CBB9"/></svg>
+        <a class="brand brand--footer" href="#top" aria-label="맨 위로">
+          <span class="footer-logo-panel">
+            <img src="assets/ozoneheal-logo.png" alt="ozone heal — CLEAN FRESH HEALING"
+                 width="960" height="472" loading="lazy" decoding="async">
           </span>
           <span class="brand-text">
             <strong>주식회사 오존힐</strong>
@@ -1434,13 +1894,15 @@
           </span>
         </a>
         <p>의료기기·무역업(수출입)·도소매<br>STANPAD™ 지혈거즈 공급 및 유통</p>
+        <p class="footer-slogan">CLEAN FRESH HEALING</p>
       </div>
 
       <nav class="footer-nav" aria-label="바닥글 메뉴">
         <a href="#product">제품 소개</a>
         <a href="#principle">작용 원리</a>
-        <a href="#compare">성능 비교</a>
+        <a href="#compare">성능·근거</a>
         <a href="#application">적용 분야</a>
+        <a href="#safety">인증·안전</a>
         <a href="#company">회사 소개</a>
         <a href="#contact">문의</a>
       </nav>
