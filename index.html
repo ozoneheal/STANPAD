@@ -567,6 +567,27 @@
   }
   .app-note svg{width:20px;height:20px;color:var(--blue);flex-shrink:0;margin-top:2px}
 
+  /* ---- Official blog link ---- */
+  .blog-cta{
+    display:flex;flex-wrap:wrap;gap:clamp(18px,2.4vw,30px);
+    align-items:center;justify-content:space-between;
+    margin-top:clamp(24px,3vw,32px);
+    padding:clamp(22px,2.8vw,32px) clamp(22px,3.2vw,38px);
+    border-radius:var(--radius-lg);border:1px solid #CFE9E6;
+    background:linear-gradient(115deg,#F1FBFA 0%,#EDF4FA 100%);
+  }
+  .blog-cta-copy{display:flex;gap:16px;align-items:flex-start;flex:1 1 400px;min-width:0}
+  .blog-cta-ico{
+    width:46px;height:46px;border-radius:13px;flex-shrink:0;
+    display:grid;place-items:center;background:var(--teal);color:#062B27;
+    box-shadow:0 10px 22px -14px rgba(15,181,166,.95);
+  }
+  .blog-cta-ico svg{width:22px;height:22px}
+  .blog-cta .eyebrow{color:var(--teal-dark)}
+  .blog-cta h3{font-size:clamp(1.05rem,1.8vw,1.28rem);margin-top:7px;line-height:1.45}
+  .blog-cta p{font-size:.88rem;color:var(--muted);line-height:1.75;margin-top:8px}
+  .blog-cta .btn{flex-shrink:0}
+
   /* ============================================================
      Company
      ============================================================ */
@@ -1034,6 +1055,7 @@
     .steps{grid-template-columns:1fr}
     .step{padding-left:0}
     .hero-cta .btn{width:100%}
+    .blog-cta .btn{width:100%}
     .hv-stats b{font-size:1.02rem}
     .hv-stats span{font-size:.64rem}
     .hv-float{font-size:.72rem;padding:7px 11px}
@@ -1740,6 +1762,23 @@
           <li>흉부외과</li><li>성형외과</li><li>비뇨기과</li><li>마취통증의학과</li><li>치과</li>
         </ul>
       </div>
+
+      <div class="blog-cta reveal">
+        <div class="blog-cta-copy">
+          <span class="blog-cta-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5h16v13H4z"/><path d="M8 9h8M8 12.5h8M8 16h5"/></svg>
+          </span>
+          <div>
+            <span class="eyebrow">공식 블로그</span>
+            <h3>수술 현장에서의 STANPAD 실제 사용 사례</h3>
+            <p>오존힐 공식 네이버 블로그에서 수술현장에서 확인된 지혈 사례와 제품 이야기를 확인하실 수 있습니다.</p>
+          </div>
+        </div>
+        <a class="btn btn--dark" href="https://blog.naver.com/bigdra/223931311308" target="_blank" rel="noopener noreferrer">
+          실제 사용 사례 보기
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+        </a>
+      </div>
     </div>
   </section>
 
@@ -2060,6 +2099,7 @@
         <a href="#safety">인증·안전</a>
         <a href="#company">회사 소개</a>
         <a href="#contact">문의</a>
+        <a href="https://blog.naver.com/bigdra/223931311308" target="_blank" rel="noopener noreferrer">공식 블로그</a>
       </nav>
     </div>
 
