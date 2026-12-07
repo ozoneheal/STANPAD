@@ -917,6 +917,13 @@
   .faq details[open] summary::after{transform:rotate(45deg)}
   .faq .faq-body{padding:0 22px 20px;font-size:.9rem;color:var(--muted);line-height:1.8}
   .faq .faq-body p + p{margin-top:8px}
+  .faq-sub{margin-top:36px;font-size:1.05rem;color:var(--navy-900)}
+  .faq-subnote{margin-top:7px;font-size:.8rem;color:var(--muted);line-height:1.65}
+  .faq-src{
+    display:block;margin-top:12px;padding-top:9px;border-top:1px dashed var(--line-strong);
+    font-size:.73rem;color:#8A9AAD;font-style:normal;letter-spacing:.01em;
+  }
+  .faq-foot{margin-top:14px;font-size:.75rem;color:var(--muted);line-height:1.7}
 
   .slogan{display:flex;flex-direction:column;gap:5px;margin-top:28px}
   .slogan-word{
@@ -1718,6 +1725,47 @@
             </div>
           </details>
         </div>
+
+        <h4 class="faq-sub">비급여·산재 청구 Q&amp;A</h4>
+        <p class="faq-subnote">건강보험심사평가원·근로복지공단 회신 요약 · 보건복지부 고시 제2021-48호(2021. 7. 1. 시행) 기준</p>
+
+        <div class="faq faq--billing">
+          <details>
+            <summary>급여 대상 외에 비급여로 청구할 때는 어떤 코드를 쓰나요?</summary>
+            <div class="faq-body">
+              <p>보건복지부 고시 제2021-48호에 따라 급여 대상(혈관 중재적 시술·혈관조영 촬영 후 동맥 천자 지혈, 혈액투석·동맥도관 제거 후 지혈 등) 이외에 사용하는 경우, 환자에게 충분히 설명하고 동의를 받은 뒤 비급여로 산정할 수 있습니다.</p>
+              <p>기존 비급여 코드는 급여 전환(2021. 7. 1.)과 동시에 삭제되었으므로, 비급여로 사용할 때도 전환된 급여코드 <strong>K9205088</strong>을 사용해야 합니다.</p>
+              <cite class="faq-src">건강보험심사평가원 회신 · 2022. 03. 22</cite>
+            </div>
+          </details>
+
+          <details>
+            <summary>비침습적 지혈용 패드형의 급여상한가는 어떤 단위로 적용되나요?</summary>
+            <div class="faq-body">
+              <p>‘비침습적 지혈용-패드형’의 급여상한가격은 포장단위가 아니라 <strong>낱개 1EA(개) 기준</strong>으로 적용됩니다. 다매 포장 제품도 낱개 기준으로 산정합니다.</p>
+              <cite class="faq-src">건강보험심사평가원 회신 · 2021. 07. 05</cite>
+            </div>
+          </details>
+
+          <details>
+            <summary>비급여 청구 시 별도의 환자 동의서 양식이 필요한가요?</summary>
+            <div class="faq-body">
+              <p>해당 치료재료만을 위한 별도 동의서 양식을 새로 만들 필요는 없으며, 의료기관 내 기존 비급여 동의서 절차에 따라 자율적으로 관리할 수 있습니다.</p>
+              <p>다만 의료법 시행규칙 제42조의2에 따라 진료 전에 비급여 대상 항목과 가격을 환자(또는 보호자)에게 직접 설명해야 합니다. 수술·수혈·진정마취 등 지체 시 환자의 생명이 위험해지거나 심신상 중대한 장애를 가져올 우려가 있는 경우에는 적용되지 않습니다.</p>
+              <cite class="faq-src">건강보험심사평가원 회신 · 2021. 08. 19</cite>
+            </div>
+          </details>
+
+          <details>
+            <summary>산재환자에게 인정기준을 초과해 사용한 경우 어떻게 청구하나요?</summary>
+            <div class="faq-body">
+              <p>STANPAD를 인정기준 초과 사용한 경우라도 산재근로자에게 비용을 부담시킬 수 없으며, <strong>의료기관에서 산재진료비로 청구</strong>해야 합니다.</p>
+              <p>산정횟수를 초과해 사용한 경우에는 의학적 소견과 관련 자료를 바탕으로 의학적 타당성 여부를 별도로 검토합니다.</p>
+              <cite class="faq-src">근로복지공단 회신 · 2022. 02. 16</cite>
+            </div>
+          </details>
+        </div>
+        <p class="faq-foot">※ 위 내용은 2021~2022년 공공기관 회신을 요약한 것입니다. 실제 청구·산정은 최신 고시와 의료기관의 심사 기준을 확인하시기 바랍니다.</p>
       </div>
     </div>
   </section>
