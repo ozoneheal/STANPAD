@@ -963,10 +963,129 @@
   .footer-slogan{margin-top:10px;font-size:.71rem;font-weight:700;letter-spacing:.22em;color:#7E93AC}
 
   /* ============================================================
+     B2B top notice bar
+     ============================================================ */
+  .topbar{
+    background:linear-gradient(90deg,#0B1F3A 0%,#132C4E 55%,#0B1F3A 100%);
+    color:#DCE7F4;border-bottom:1px solid rgba(255,255,255,.09);
+  }
+  .topbar-inner{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:14px 20px;flex-wrap:wrap;padding-block:9px;
+  }
+  .topbar-text{display:flex;align-items:center;gap:10px;font-size:.83rem;line-height:1.55;min-width:0}
+  .topbar-badge{
+    flex-shrink:0;font-size:.65rem;font-weight:800;letter-spacing:.12em;
+    padding:3px 8px;border-radius:5px;background:var(--teal);color:#062B27;
+  }
+  .topbar-actions{display:flex;align-items:center;gap:14px;flex-shrink:0}
+  .topbar-link{
+    font-size:.79rem;font-weight:700;color:#9FBAD6;
+    border-bottom:1px solid rgba(159,186,214,.45);padding-bottom:1px;
+    transition:color .18s ease, border-color .18s ease;
+  }
+  .topbar-link:hover{color:#fff;border-color:#5BE3D4}
+  .topbar-dl{
+    display:inline-flex;align-items:center;gap:7px;
+    font-size:.79rem;font-weight:800;color:#062B27;letter-spacing:-.01em;
+    padding:7px 13px;border-radius:8px;background:var(--teal);
+    transition:background .18s ease, transform .18s ease;
+  }
+  .topbar-dl:hover{background:#14C6B6;transform:translateY(-1px)}
+  .topbar-dl svg{width:15px;height:15px;flex-shrink:0}
+
+  /* ============================================================
+     Real product photo gallery
+     ============================================================ */
+  .real-gallery{
+    display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2vw,20px);
+    margin-top:clamp(28px,3.6vw,42px);
+  }
+  .real-gallery figure{
+    margin:0;border-radius:var(--radius);overflow:hidden;
+    border:1px solid var(--line);background:#fff;box-shadow:var(--shadow-sm);
+  }
+  .real-gallery img{
+    display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:#EEF4FA;
+  }
+  .real-gallery figcaption{
+    padding:14px 18px 16px;font-size:.83rem;color:var(--muted);line-height:1.65;
+  }
+  .real-gallery figcaption b{
+    display:block;font-size:.93rem;color:var(--navy-900);margin-bottom:3px;letter-spacing:-.02em;
+  }
+
+  /* ============================================================
+     B2B / dealer · delivery
+     ============================================================ */
+  .b2b-band{
+    background:
+      radial-gradient(900px 420px at 10% 0%, rgba(15,181,166,.2), transparent 62%),
+      radial-gradient(760px 460px at 96% 88%, rgba(29,111,224,.22), transparent 60%),
+      linear-gradient(160deg,#0C2240,#08182D);
+    color:#fff;
+  }
+  .b2b-band .section-head h2{color:#fff}
+  .b2b-band .section-head p{color:#B9C9DC}
+  .b2b-grid{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,20px);
+  }
+  .b2b-card{
+    border-radius:var(--radius);padding:clamp(22px,2.4vw,28px);
+    background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.13);
+    transition:background .22s ease, border-color .22s ease, transform .22s ease;
+  }
+  .b2b-card:hover{background:rgba(255,255,255,.09);border-color:rgba(91,227,212,.45);transform:translateY(-4px)}
+  .b2b-ico{
+    width:44px;height:44px;border-radius:12px;margin-bottom:18px;
+    display:grid;place-items:center;background:rgba(15,181,166,.18);color:#5BE3D4;
+  }
+  .b2b-ico svg{width:22px;height:22px}
+  .b2b-card h3{color:#fff;font-size:1.02rem;line-height:1.45;margin-bottom:9px}
+  .b2b-card p{color:#A9BDD4;font-size:.88rem;line-height:1.75}
+  .b2b-card ul{margin-top:14px;display:grid;gap:7px}
+  .b2b-card li{
+    display:flex;gap:8px;align-items:flex-start;
+    font-size:.83rem;color:#C7D6E6;line-height:1.6;
+  }
+  .b2b-card li svg{width:15px;height:15px;flex-shrink:0;margin-top:3px;color:#5BE3D4}
+
+  .b2b-badges{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:12px;
+    margin-top:clamp(22px,2.8vw,30px);
+  }
+  .b2b-badge{
+    padding:16px 18px;border-radius:12px;
+    background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.1);
+  }
+  .b2b-badge b{
+    display:block;font-size:.85rem;color:#fff;line-height:1.5;letter-spacing:-.015em;
+  }
+  .b2b-badge span{display:block;font-size:.75rem;color:#8FA6C0;margin-top:4px;line-height:1.55}
+
+  .b2b-panel{
+    display:flex;flex-wrap:wrap;gap:clamp(18px,2.6vw,34px);
+    align-items:center;justify-content:space-between;
+    margin-top:clamp(24px,3.2vw,36px);
+    padding:clamp(24px,3vw,34px) clamp(22px,3.2vw,38px);
+    border-radius:var(--radius-lg);
+    background:linear-gradient(115deg,rgba(15,181,166,.15) 0%,rgba(29,111,224,.14) 100%);
+    border:1px solid rgba(255,255,255,.17);
+  }
+  .b2b-panel-copy{flex:1 1 380px;min-width:0}
+  .b2b-panel-copy h3{color:#fff;font-size:clamp(1.05rem,1.8vw,1.28rem);margin-top:9px;line-height:1.45}
+  .b2b-panel-copy p{font-size:.88rem;color:#B9C9DC;line-height:1.75;margin-top:9px}
+  .b2b-panel-copy .b2b-contact{
+    font-size:.84rem;color:#8CF0E3;font-variant-numeric:tabular-nums;letter-spacing:.01em;
+  }
+  .b2b-panel-actions{display:flex;flex-wrap:wrap;gap:10px;flex-shrink:0}
+
+  /* ============================================================
      Responsive
      ============================================================ */
   @media (max-width:1080px){
-    .nav a{padding:8px 10px;font-size:.88rem}
+    .nav{gap:2px}
+    .nav a{padding:8px 9px;font-size:.84rem}
     .header-call{padding:8px 11px;font-size:.82rem}
   }
 
@@ -1002,6 +1121,8 @@
     .spec-strip{grid-template-columns:repeat(3,1fr)}
     .company-layout{grid-template-columns:1fr}
     .contact-layout{grid-template-columns:1fr}
+    .b2b-grid{grid-template-columns:1fr}
+    .b2b-badges{grid-template-columns:1fr 1fr}
   }
 
   @media (max-width:720px){
@@ -1022,6 +1143,12 @@
     .model-table td,.model-table th{padding-left:6px;padding-right:6px}
     .usage-steps ol{grid-template-columns:1fr}
     .form-grid{grid-template-columns:1fr}
+    .real-gallery{grid-template-columns:1fr}
+    .b2b-badges{grid-template-columns:1fr}
+    .topbar-text{font-size:.78rem}
+    .topbar-actions{width:100%}
+    .topbar-link{display:none}
+    .topbar-dl{flex:1 1 auto;justify-content:center}
 
     /* comparison table -> stacked cards */
     table.compare,table.compare tbody,table.compare tr,table.compare th,table.compare td{display:block;width:100%}
@@ -1056,6 +1183,8 @@
     .step{padding-left:0}
     .hero-cta .btn{width:100%}
     .blog-cta .btn{width:100%}
+    .b2b-panel-actions{width:100%}
+    .b2b-panel-actions .btn{width:100%}
     .hv-stats b{font-size:1.02rem}
     .hv-stats span{font-size:.64rem}
     .hv-float{font-size:.72rem;padding:7px 11px}
@@ -1179,6 +1308,23 @@
 <body>
 <a class="skip-link" href="#main">본문으로 바로가기</a>
 
+<!-- ===================== B2B top notice ===================== -->
+<div class="topbar" role="region" aria-label="B2B 대리점·구급함 납품 안내">
+  <div class="container topbar-inner">
+    <p class="topbar-text">
+      <span class="topbar-badge">B2B</span>
+      <span>대리점·구급함 납품 안내 — 제안서와 견적을 확인하세요.</span>
+    </p>
+    <div class="topbar-actions">
+      <a class="topbar-link" href="#b2b">납품 안내 보기</a>
+      <a class="topbar-dl" href="assets/stanpad-b2b-proposal-261211.pdf" download="STANPAD_대리점_B2B_제안서_261211.pdf" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v11"/><path d="m7.5 9.5 4.5 4.5 4.5-4.5"/><path d="M4 17v2.5A1.5 1.5 0 0 0 5.5 21h13a1.5 1.5 0 0 0 1.5-1.5V17"/></svg>
+        B2B 대리점·구급함 납품 제안서 다운로드 (PDF)
+      </a>
+    </div>
+  </div>
+</div>
+
 <!-- ===================== Header ===================== -->
 <header class="site-header" id="top">
   <div class="container header-inner">
@@ -1192,6 +1338,7 @@
       <a href="#principle">작용 원리</a>
       <a href="#compare">성능·근거</a>
       <a href="#application">적용 분야</a>
+      <a href="#b2b">B2B 납품</a>
       <a href="#safety">인증·안전</a>
       <a href="#company">회사 소개</a>
       <a href="#contact">문의</a>
@@ -1247,6 +1394,12 @@
               <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/>
             </svg>
             전화 상담
+          </a>
+          <a class="btn btn--ghost" href="assets/stanpad-b2b-proposal-261211.pdf" download="STANPAD_대리점_B2B_제안서_261211.pdf" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3v11"/><path d="m7.5 9.5 4.5 4.5 4.5-4.5"/><path d="M4 17v2.5A1.5 1.5 0 0 0 5.5 21h13a1.5 1.5 0 0 0 1.5-1.5V17"/>
+            </svg>
+            B2B 제안서 다운로드 (PDF)
           </a>
         </div>
         <p class="hero-note reveal" data-delay="3">
@@ -1442,6 +1595,27 @@
           </table>
           <p class="model-note">전 제품 진공 포장·멸균 공급, 거즈 중앙에 X-ray 감지선 내장. 유효기간은 제조일로부터 3년입니다.</p>
         </div>
+      </div>
+
+      <div class="real-gallery reveal">
+        <figure>
+          <img src="assets/stanpad-real-gauze-2.jpg"
+               alt="STANPAD 지혈거즈를 전개한 실물 사진 — 누런 카올린 코팅 거즈 가로 방향으로 파란색 X-ray 감지선 두 줄이 보입니다"
+               width="1970" height="970" loading="lazy" decoding="async">
+          <figcaption>
+            <b>실물 제품 · 전개</b>
+            제품을 펼친 모습입니다. 거즈 전체에 파란색 X-ray 감지선이 두 줄 들어 있습니다.
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="assets/stanpad-real-gauze-1.jpg"
+               alt="STANPAD 지혈거즈를 사용 전 상태로 접어 놓은 실물 사진 — 파란색 X-ray 감지선 두 줄이 나란히 보입니다"
+               width="1120" height="910" loading="lazy" decoding="async">
+          <figcaption>
+            <b>실물 제품 · 접힌 상태</b>
+            사용 전 접힌 모습입니다. 수술 중·수술 후 X-ray로 적용 위치와 거즈 잔류 여부를 확인할 수 있습니다.
+          </figcaption>
+        </figure>
       </div>
 
       <dl class="usage-strip reveal">
@@ -1782,6 +1956,99 @@
     </div>
   </section>
 
+  <!-- ===================== B2B / dealer & delivery ===================== -->
+  <section class="section b2b-band" id="b2b" aria-labelledby="b2b-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow eyebrow--light">B2B · 대리점 · 구급함 납품</span>
+        <h2 id="b2b-title">대학병원 응급실부터<br>학교·관공서 구급함까지</h2>
+        <p>
+          STANPAD™는 국소지혈용 드레싱(의료기기 2등급)으로 허가받은 제품입니다.
+          의료기관 납품은 물론 산업·건설현장과 학교·관공서의 의무 구급함, 대리점 공급까지
+          취급 품목과 수량·규격을 알려주시면 견적과 공급 일정을 회신드립니다.
+        </p>
+      </div>
+
+      <div class="b2b-grid">
+        <article class="b2b-card reveal">
+          <span class="b2b-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V7.2L12 3.5l8 3.7V21"/><path d="M2 21h20"/><path d="M12 8.2v5"/><path d="M9.5 10.7h5"/></svg>
+          </span>
+          <h3>대학병원 · 응급실 · 외상센터</h3>
+          <p>수술·외상·응급처치 현장에서 쓰는 국소지혈용 드레싱입니다.</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>응급실·수술실·외상센터 비치용</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>선별급여 코드 K9205088 적용 품목</li>
+          </ul>
+        </article>
+
+        <article class="b2b-card reveal" data-delay="1">
+          <span class="b2b-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17.5a9 9 0 0 1 18 0"/><path d="M2 17.5h20v2.8H2z"/><path d="M9 8.8V5h6v3.8"/><path d="M12 5V2.6"/></svg>
+          </span>
+          <h3>산업 · 건설현장</h3>
+          <p>현장 구급함과 안전보건 비품으로 상비할 수 있는 멸균 지혈거즈입니다.</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>감마선 멸균·진공 포장 제품</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>실온 1~30℃ 보관, 유효기간 3년</li>
+          </ul>
+        </article>
+
+        <article class="b2b-card reveal" data-delay="2">
+          <span class="b2b-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V10.5M10 21V10.5M14 21V10.5M19 21V10.5"/><path d="M3 10.5 12 4l9 6.5z"/></svg>
+          </span>
+          <h3>학교 · 관공서 · 차량 구급함</h3>
+          <p>의무 비치 구급함에 넣을 수 있는 5cm·10cm 두 규격을 공급합니다.</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>5cm × 5cm 5매 / 10cm × 10cm 1·10매</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 13 4 4L19 7"/></svg>샘플·시험 성적서·제품 소개서 요청 가능</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="b2b-badges reveal">
+        <div class="b2b-badge">
+          <b>KTC 생물학적 안전성·멸균 시험 적합</b>
+          <span>MD 2016-00055 · MD 2016-00173</span>
+        </div>
+        <div class="b2b-badge">
+          <b>국내 특허 출원 10-2016-0088092</b>
+          <span>카올린 코팅 지혈거즈 제조기술</span>
+        </div>
+        <div class="b2b-badge">
+          <b>선별급여 코드 K9205088</b>
+          <span>국소지혈용 드레싱 · 2등급 제인 16-4746호</span>
+        </div>
+        <div class="b2b-badge">
+          <b>임상 피드백 · 논문 근거</b>
+          <span>대한외상학회 임상 피드백, 해외 카올린 지혈거즈 임상 논문 보유</span>
+        </div>
+      </div>
+
+      <div class="b2b-panel reveal">
+        <div class="b2b-panel-copy">
+          <span class="eyebrow eyebrow--light">납품 · 대리점 문의</span>
+          <h3>B2B 대리점·구급함 납품 제안서 (PDF · A4 1장)</h3>
+          <p>
+            허가 정보, 규격·포장, 검증 근거, 추천 납품처를 한 장으로 정리했습니다.
+            내려받아 구매·안전 담당자에게 그대로 전달하실 수 있습니다.
+            취급 품목·납품 수량·규격(5cm / 10cm)을 알려주시면 견적과 공급 일정을 회신드립니다.
+          </p>
+          <p class="b2b-contact">TEL 02-2039-7581 · FAX 070-4369-7584 · ozoneheal@naver.com</p>
+        </div>
+        <div class="b2b-panel-actions">
+          <a class="btn btn--primary" href="assets/stanpad-b2b-proposal-261211.pdf" download="STANPAD_대리점_B2B_제안서_261211.pdf" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v11"/><path d="m7.5 9.5 4.5 4.5 4.5-4.5"/><path d="M4 17v2.5A1.5 1.5 0 0 0 5.5 21h13a1.5 1.5 0 0 0 1.5-1.5V17"/></svg>
+            제안서 다운로드 (PDF)
+          </a>
+          <a class="btn btn--ghost-light" href="tel:02-2039-7581">납품 상담 02-2039-7581</a>
+          <a class="btn btn--ghost-light" href="mailto:ozoneheal@naver.com?subject=%5BSTANPAD%20B2B%20%EB%82%A9%ED%92%88%C2%B7%EB%8C%80%EB%A6%AC%EC%A0%90%20%EB%AC%B8%EC%9D%98%5D">이메일로 견적 요청</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ===================== Certification / safety / FAQ ===================== -->
   <section class="section section--tint" id="safety" aria-labelledby="safety-title">
     <div class="container">
@@ -2096,6 +2363,7 @@
         <a href="#principle">작용 원리</a>
         <a href="#compare">성능·근거</a>
         <a href="#application">적용 분야</a>
+        <a href="#b2b">B2B 납품</a>
         <a href="#safety">인증·안전</a>
         <a href="#company">회사 소개</a>
         <a href="#contact">문의</a>
