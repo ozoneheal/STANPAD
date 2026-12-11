@@ -10,4 +10,14 @@
       <image:title>STANPAD™ 지혈거즈</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://ozoneheal.github.io/STANPAD/b2b.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://ozoneheal.github.io/STANPAD/assets/stanpad-real-gauze-2.jpg</image:loc>
+      <image:title>STANPAD 실물 제품 — 파란색 X-ray 감지선 2줄</image:title>
+    </image:image>
+  </url>
 </urlset>
