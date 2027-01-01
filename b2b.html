@@ -156,6 +156,51 @@
   .cert .no{display:inline-block;margin-top:12px;font-size:.8rem;font-weight:700;letter-spacing:.02em;
     color:var(--teal-dark);background:var(--teal-soft);border-radius:8px;padding:4px 9px}
 
+  /* clinical evidence */
+  .evidence{background:linear-gradient(160deg,var(--navy-900) 0%,#0E2444 54%,var(--navy-800) 100%);color:#fff;position:relative;overflow:hidden}
+  .evidence::before{content:"";position:absolute;right:-10%;top:-38%;width:540px;height:540px;
+    background:radial-gradient(circle at 50% 50%,rgba(15,181,166,.22),rgba(15,181,166,0) 68%);pointer-events:none}
+  .evidence .container{position:relative;z-index:1}
+  .evidence .section-head{max-width:880px;margin-bottom:clamp(24px,3.4vw,38px)}
+  .evidence .section-head h2{color:#fff}
+  .evidence .section-head p{color:#C7D6E8}
+  .evidence-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .evidence-tag{display:inline-flex;align-items:center;font-size:.78rem;font-weight:600;color:#D9F5F0;
+    border:1px solid rgba(127,227,216,.36);background:rgba(127,227,216,.08);border-radius:999px;padding:4px 11px}
+  .chart-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  @media(max-width:820px){.chart-grid{grid-template-columns:1fr}}
+  .chart-card{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);
+    padding:22px 22px 20px;box-shadow:0 22px 46px -30px rgba(0,0,0,.7)}
+  .chart-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px;margin-bottom:18px}
+  .chart-head h3{color:#fff;font-size:1.06rem}
+  .chart-delta{display:inline-flex;align-items:center;font-size:.78rem;font-weight:800;letter-spacing:.01em;
+    color:#062B27;background:#7FE3D8;border-radius:999px;padding:4px 11px;white-space:nowrap}
+  .bar-row + .bar-row{margin-top:14px}
+  .bar-label{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 10px;margin-bottom:7px}
+  .bar-label span{font-size:.86rem;font-weight:600;color:#D7E4F3}
+  .bar-label b{font-size:.98rem;font-weight:800;color:#fff;letter-spacing:-.01em}
+  .bar-label b small{font-size:.76rem;font-weight:500;color:#9FB4CD;margin-left:2px}
+  .bar-track{height:18px;border-radius:999px;background:rgba(255,255,255,.1);overflow:hidden}
+  .bar-fill{display:block;height:100%;border-radius:999px}
+  .bar-fill--kaolin{background:linear-gradient(90deg,var(--teal-dark),#2ED3C2)}
+  .bar-fill--control{background:linear-gradient(90deg,#5F7693,#8CA3BF)}
+  .evidence-notes{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+  @media(max-width:820px){.evidence-notes{grid-template-columns:1fr}}
+  .evidence-note{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);
+    padding:18px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 18px}
+  .note-kicker{display:block;margin-bottom:3px;font-size:.74rem;font-weight:800;letter-spacing:.12em;color:#7FE3D8;text-transform:uppercase}
+  .evidence-note p{color:#DCE8F5;font-size:.92rem;font-weight:600}
+  .note-sub{display:block;margin-top:4px;font-size:.8rem;font-weight:500;color:#9FB4CD}
+  .note-check{width:34px;height:34px;flex-shrink:0;border-radius:50%;background:rgba(127,227,216,.16);color:#7FE3D8;
+    display:flex;align-items:center;justify-content:center;font-size:1rem;font-weight:800}
+  .evidence-secondary{margin-top:18px;padding:14px 18px;border-radius:12px;background:rgba(255,255,255,.04);
+    border:1px solid rgba(255,255,255,.1);font-size:.86rem;color:#BFD1E3;line-height:1.75}
+  .evidence-secondary b{color:#fff}
+  .evidence-secondary a{color:#8FE9DE;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+  .evidence-secondary a:hover{color:#fff}
+  .evidence-disclaimer{margin-top:16px;padding:14px 18px;border-radius:12px;background:#FFF3D1;border-left:5px solid #E8A317;
+    color:#3F3214;font-size:.88rem;font-weight:700;line-height:1.72}
+
   /* mid banner */
   .banner-band{background:var(--bg);padding-block:0 clamp(14px,2.4vw,26px)}
   .banner-card{max-width:920px;margin-inline:auto;border-radius:var(--radius-lg);overflow:hidden;
@@ -401,6 +446,81 @@
         <span class="no">10-2016-0088092</span>
       </article>
     </div>
+  </div>
+</section>
+
+<!-- ===================== 임상 문헌 참고 ===================== -->
+<section class="section evidence" id="evidence" aria-labelledby="evidence-title">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow eyebrow--light">임상 문헌 · 참고 자료</span>
+      <h2 id="evidence-title">공개 임상 문헌 참고 — 카올린 지혈거즈 지혈률 비교</h2>
+      <p>Mumtaz MA et al., JTCVS Open. 2023 (다기관 무작위 대조 임상시험, n=231 · 비흡수성 카올린 지혈거즈 vs 일반 거즈)</p>
+      <div class="evidence-tags" aria-label="문헌 개요">
+        <span class="evidence-tag">다기관 무작위 대조 임상시험 · 7개 기관</span>
+        <span class="evidence-tag">n = 231 · 2:1 무작위 배정</span>
+        <span class="evidence-tag">심장 수술 · 경도~중등도 출혈</span>
+      </div>
+    </div>
+
+    <div class="chart-grid">
+      <figure class="chart-card">
+        <figcaption class="chart-head">
+          <h3>5분 내 지혈률</h3>
+          <span class="chart-delta">+20.7%p · P &lt; .001</span>
+        </figcaption>
+        <div class="bar-row">
+          <div class="bar-label"><span>카올린 지혈거즈</span><b>79.1% <small>(121/153)</small></b></div>
+          <div class="bar-track"><span class="bar-fill bar-fill--kaolin" style="width:79.1%"></span></div>
+        </div>
+        <div class="bar-row">
+          <div class="bar-label"><span>일반 거즈</span><b>58.4% <small>(45/78)</small></b></div>
+          <div class="bar-track"><span class="bar-fill bar-fill--control" style="width:58.4%"></span></div>
+        </div>
+      </figure>
+      <figure class="chart-card">
+        <figcaption class="chart-head">
+          <h3>10분 내 지혈률</h3>
+          <span class="chart-delta">+21.4%p · P &lt; .001</span>
+        </figcaption>
+        <div class="bar-row">
+          <div class="bar-label"><span>카올린 지혈거즈</span><b>89.8% <small>(137/153)</small></b></div>
+          <div class="bar-track"><span class="bar-fill bar-fill--kaolin" style="width:89.8%"></span></div>
+        </div>
+        <div class="bar-row">
+          <div class="bar-label"><span>일반 거즈</span><b>68.4% <small>(52/78)</small></b></div>
+          <div class="bar-track"><span class="bar-fill bar-fill--control" style="width:68.4%"></span></div>
+        </div>
+      </figure>
+    </div>
+
+    <div class="evidence-notes">
+      <div class="evidence-note">
+        <div>
+          <span class="note-kicker">30일 안전성</span>
+          <p>이상반응 군 간 유의한 차이 없음.</p>
+        </div>
+        <span class="note-check" aria-hidden="true">✓</span>
+      </div>
+      <div class="evidence-note">
+        <div>
+          <span class="note-kicker">원문 출처 · PubMed</span>
+          <p>Mumtaz MA et al., JTCVS Open. 2023 · PMID 37425449<span class="note-sub">원문 시험 제품: QuikClot Control+ (타사 비흡수성 카올린 지혈거즈)</span></p>
+        </div>
+        <a class="btn btn--primary" href="https://pubmed.ncbi.nlm.nih.gov/37425449/" target="_blank" rel="noopener">
+          PubMed 원문 보기
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M18 14v5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 19V8a1.5 1.5 0 0 1 1.5-1.5H10"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <p class="evidence-secondary">
+      <b>보조 문헌</b> — <a href="https://pubmed.ncbi.nlm.nih.gov/39907772/" target="_blank" rel="noopener">Trentzsch H et al., Eur J Trauma Emerg Surg. 2025</a> · 독일 중증 손상 병원 전 지혈 가이드라인: 카올린의 내인성 응고 경로 활성화 및 적절한 직접 압박의 중요성 언급.
+    </p>
+
+    <p class="evidence-disclaimer" role="note">
+      ※ 본 자료는 카올린 기반 비흡수성 지혈거즈에 관한 해외 공개 학술 문헌(타사 상용 제품 포함)의 참고 데이터이며, STANPAD™의 직접 임상시험 결과나 우월성 주장이 아닙니다.
+    </p>
   </div>
 </section>
 
