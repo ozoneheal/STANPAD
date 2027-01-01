@@ -263,6 +263,7 @@
   }
   .chip i{width:7px;height:7px;border-radius:50%;background:var(--teal);flex-shrink:0}
   .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+  .hero-cta-docs{display:flex;flex-wrap:wrap;gap:12px}
   .hero-note{
     margin-top:20px;font-size:.82rem;color:var(--muted);
     display:flex;align-items:center;gap:8px;flex-wrap:wrap;
@@ -1183,6 +1184,7 @@
     .steps{grid-template-columns:1fr}
     .step{padding-left:0}
     .hero-cta .btn{width:100%}
+    .hero-cta-docs{width:100%}
     .blog-cta .btn{width:100%}
     .b2b-panel-actions{width:100%}
     .b2b-panel-actions .btn{width:100%}
@@ -1402,18 +1404,20 @@
             </svg>
             B2B 제안서 다운로드 (PDF)
           </a>
-          <a class="btn btn--ghost" href="assets/STANPAD_Catalog_KO_2027.pdf" download="STANPAD_Catalog_KO_2027.pdf" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M12 3v11"/><path d="m7.5 9.5 4.5 4.5 4.5-4.5"/><path d="M4 17v2.5A1.5 1.5 0 0 0 5.5 21h13a1.5 1.5 0 0 0 1.5-1.5V17"/>
-            </svg>
-            국문 카탈로그 (PDF)
-          </a>
-          <a class="btn btn--ghost" href="assets/STANPAD_Catalog_EN_2027.pdf" download="STANPAD_Catalog_EN_2027.pdf" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M12 3v11"/><path d="m7.5 9.5 4.5 4.5 4.5-4.5"/><path d="M4 17v2.5A1.5 1.5 0 0 0 5.5 21h13a1.5 1.5 0 0 0 1.5-1.5V17"/>
-            </svg>
-            English Catalog (PDF)
-          </a>
+          <div class="hero-cta-docs">
+            <a class="btn btn--ghost" href="assets/STANPAD_Catalog_KO_2027.pdf" download="STANPAD_Catalog_KO_2027.pdf" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3v11"/><path d="m7.5 9.5 4.5 4.5 4.5-4.5"/><path d="M4 17v2.5A1.5 1.5 0 0 0 5.5 21h13a1.5 1.5 0 0 0 1.5-1.5V17"/>
+              </svg>
+              국문 카탈로그 (PDF)
+            </a>
+            <a class="btn btn--ghost" href="assets/STANPAD_Catalog_EN_2027.pdf" download="STANPAD_Catalog_EN_2027.pdf" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3v11"/><path d="m7.5 9.5 4.5 4.5 4.5-4.5"/><path d="M4 17v2.5A1.5 1.5 0 0 0 5.5 21h13a1.5 1.5 0 0 0 1.5-1.5V17"/>
+              </svg>
+              English Catalog (PDF)
+            </a>
+          </div>
         </div>
         <p class="hero-note reveal" data-delay="3">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
